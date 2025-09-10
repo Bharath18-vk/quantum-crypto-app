@@ -1,0 +1,5 @@
+Algorithm,KeygenTime(s),PublicKey(bytes),PrivateKey(bytes),Ciphertext(bytes),Signature(bytes)
+RSA-2048,1.1668,294,1191,NA,NA
+ECC-P256,0.0032,91,138,NA,NA
+Kyber-512,0.0000,800,1632,768,NA
+Dilithium-2,0.0000,1312,2528,NA,2420
